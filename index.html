@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fal Medical Clinic | عيادة فال الطبية</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; }
+    header { background: #0d6efd; color: white; padding: 20px; position: relative; display: flex; align-items: center; justify-content: space-between; }
+    header .logo { height: 50px; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    .lang-toggle { cursor: pointer; padding: 5px 10px; border: 1px solid white; border-radius: 5px; }
+    section { padding: 50px 20px; }
+    .container { max-width: 1000px; margin: auto; }
+    h1, h2 { color: #0d6efd; }
+    .services li { margin-bottom: 10px; }
+    footer { background: #f4f4f4; padding: 20px; text-align: center; }
+    .hidden { display: none; }
+    a.button { background: #0d6efd; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; }
+    .social { margin-top: 20px; }
+    .social a { color: #0d6efd; text-decoration: none; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="Fal Medical Clinic Logo" class="logo" />
+  <div class="lang-toggle">EN / AR</div>
+  <nav>
+    <a href="#about" id="nav-about-en">About Us</a>
+    <a href="#about" id="nav-about-ar" class="hidden">من نحن</a>
+    <a href="#services" id="nav-services-en">Services</a>
+    <a href="#services" id="nav-services-ar" class="hidden">خدماتنا</a>
+    <a href="#contact" id="nav-contact-en">Contact</a>
+    <a href="#contact" id="nav-contact-ar" class="hidden">اتصل بنا</a>
+  </nav>
+</header>
+
+<section id="about">
+  <div class="container">
+    <h2 id="about-title-en">About Us</h2>
+    <h2 id="about-title-ar" class="hidden">من نحن</h2>
+    <p id="about-text-en">Welcome to Fal Medical Clinic – a general practitioner clinic providing professional healthcare services with a team of experienced doctors and nurses.</p>
+    <p id="about-text-ar" class="hidden">مرحبًا بكم في عيادة فال الطبية – عيادة طبيب عام تقدم خدمات صحية احترافية بواسطة فريق من الأطباء والممرضين ذوي الخبرة.</p>
+  </div>
+</section>
+
+<section id="services" style="background: #f4f4f4;">
+  <div class="container">
+    <h2 id="services-title-en">Our Services</h2>
+    <h2 id="services-title-ar" class="hidden">خدماتنا</h2>
+    <ul class="services" id="services-list-en">
+      <li>General Check-ups</li>
+      <li>Laboratory Tests</li>
+      <li>Minor Procedures</li>
+      <li>Vaccinations</li>
+      <li>Specialized Medical Care</li>
+    </ul>
+    <ul class="services hidden" id="services-list-ar">
+      <li>الفحوصات العامة</li>
+      <li>التحاليل المخبرية</li>
+      <li>الإجراءات البسيطة</li>
+      <li>اللقاحات</li>
+      <li>الرعاية الطبية المتخصصة</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <h2 id="contact-title-en">Contact Us</h2>
+    <h2 id="contact-title-ar" class="hidden">اتصل بنا</h2>
+    <p id="contact-text-en">Instagram: <a href="https://instagram.com/Fal_medical_clinic" target="_blank">@Fal_medical_clinic</a></p>
+    <p id="contact-text-ar" class="hidden">إنستغرام: <a href="https://instagram.com/Fal_medical_clinic" target="_blank">@Fal_medical_clinic</a></p>
+  </div>
+</section>
+
+<footer>
+  &copy; 2025 Fal Medical Clinic | عيادة فال الطبية
+</footer>
+
+<script>
+  const toggle = document.querySelector('.lang-toggle');
+  toggle.addEventListener('click', () => {
+    document.querySelectorAll('[id$="-en"]').forEach(el => el.classList.toggle('hidden'));
+    document.querySelectorAll('[id$="-ar"]').forEach(el => el.classList.toggle('hidden'));
+  });
+</script>
+
+</body>
+</html>
